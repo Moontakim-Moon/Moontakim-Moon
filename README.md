@@ -1,27 +1,62 @@
-<h1 align="center">Hi 👋, I'm Moontakim Moon</h1>
-<h3 align="center">I am a Computer Science and Engineering (CSE) student and a passionate software developer. I mainly work with Java and also have experience in C and C++ programming languages. I enjoy building projects, solving problems, and learning new technologies. I am currently focused on Java development and backend programming, skilled in writing clean and efficient code, and experienced in developing Java applications using Java Swing for building user interfaces. I also have knowledge of working with SQL databases for data storage and management. I am highly interested in software development, system design, and project management, and I am always eager to improve my skills and learn new programming languages and tools.</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=moontakim-moon&label=Profile%20views&color=0e75b6&style=flat" alt="moontakim-moon" /> </p>
 
-- 🔭 I’m currently working on **Java development and backend programming**
+\<h1 align="center">Hi 👋, I'm Moontakim Moon\</h1>
 
-- 🌱 I’m currently learning **Spring Boot**
+\<h3 align="center">Computer Science & Engineering Student | Software Developer | Machine Learning & AI Enthusiast\</h3>
 
-- 💬 Ask me about **Java , C++**
+\<p align="center">   Passionate about software development, backend engineering, and exploring the potential of Artificial Intelligence. \</p>
 
-- 📫 How to reach me **moontakimmoon2020@gmail.com**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://fb.com/musfiqurrahman.moon" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="musfiqurrahman.moon" height="30" width="40" /></a>
-</p>
+### 👨‍💻 About Me
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
+I am a Computer Science and Engineering student at **Daffodil International University**, majoring in **Machine Learning and Artificial Intelligence**. I enjoy solving problems, developing software, and exploring technologies that turn ideas into practical solutions.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=moontakim-moon&show_icons=true&locale=en&layout=compact" alt="moontakim-moon" /></p>
+- 🎓 Studying Computer Science and Engineering.
+- 💻 Interested in software development and backend engineering.
+- ☕ Working with Java and exploring the Spring Boot ecosystem.
+- 🤖 Building my knowledge of Machine Learning and Artificial Intelligence.
+- 🧠 Interested in problem-solving, object-oriented programming, and database management.
+- 🚀 Always learning, experimenting, and improving my development skills.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=moontakim-moon&show_icons=true&locale=en" alt="moontakim-moon" /></p>
+### 🎯 Current Focus
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=moontakim-moon&" alt="moontakim-moon" /></p>
+- Java development and backend programming.
+- Learning Spring Boot and backend application development.
+- Strengthening my understanding of Machine Learning and AI.
+- Improving problem-solving and software design skills.
 
+### 🛠️ Languages, Tools & Technologies
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,spring,python,c,cpp,php,html,css,mysql,postgres,git,gitlab](https://skillicons.dev/icons?i=java,spring,python,c,cpp,php,html,css,mysql,postgres,git,gitlab)" />
+\</p>
+
+### 💡 Areas of Interest
+
+- Software Engineering
+- Backend Development
+- Machine Learning & Artificial Intelligence
+- Object-Oriented Programming
+- Database Management
+- Problem Solving
+
+### 🤝 Connect With Me
+
+\<p align="left">
+&#x20; \<a href="[https://linkedin.com/in/moontakim-moon-4b2879396](https://linkedin.com/in/moontakim-moon-4b2879396)" target="\_blank">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
+&#x20; \</a>
+&#x20; \<a href="[https://sites.google.com/diu.edu.bd/moon-cse-portfolio-diu/home](https://sites.google.com/diu.edu.bd/moon-cse-portfolio-diu/home)" target="\_blank">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Explore-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Explore-0A66C2?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:moontakimmoon2020\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>"Great software is built through curiosity, consistency, and continuous improvement."\</i>
+\</p>
