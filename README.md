@@ -22,9 +22,9 @@ I am a Computer Science and Engineering student at **Daffodil International Univ
 
 ### 🛠️ Languages, Tools & Technologies
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,spring,python,c,cpp,php,html,css,mysql,postgres,git,gitlab](https://skillicons.dev/icons?i=java,spring,python,c,cpp,php,html,css,mysql,postgres,git,gitlab)" />
-\</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,spring,python,c,cpp,php,html,css,mysql,postgres,git,gitlab" alt="Languages and Technologies" />
+</p>
 
 ### 💡 Areas of Interest
 
